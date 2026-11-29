@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://bene-web.ciaterbox.workers.dev/sitemap.xml
